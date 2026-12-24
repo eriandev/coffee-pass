@@ -1,3 +1,4 @@
+// biome-ignore lint/correctness/useReactNativePlatformComponents: controlled conditional import
 import { ToastAndroid } from 'react-native'
 
 export function useToast() {
