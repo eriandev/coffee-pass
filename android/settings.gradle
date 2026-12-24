@@ -1,6 +1,19 @@
-pluginManagement { includeBuild("../node_modules/@react-native/gradle-plugin") }
-plugins { id("com.facebook.react.settings") }
-extensions.configure(com.facebook.react.ReactSettingsExtension){ ex -> ex.autolinkLibrariesFromCommand() }
+pluginManagement {
+    includeBuild("../node_modules/@react-native/gradle-plugin")
+}
+
+plugins {
+    id("com.facebook.react.settings")
+}
+
+def reactNativeConfigCommand = System.getProperty("os.name").toLowerCase().contains("windows")
+    ? ["cmd", "/c", "pnpm", "exec", "react-native", "config"]
+    : ["pnpm", "exec", "react-native", "config"]
+
+extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
+    ex.autolinkLibrariesFromCommand(reactNativeConfigCommand)
+}
+
 rootProject.name = "Coffee Pass"
 include ':app'
 includeBuild('../node_modules/@react-native/gradle-plugin')

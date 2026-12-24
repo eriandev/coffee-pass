@@ -4,12 +4,12 @@
   "private": true,
   "scripts": {
     "release": "release-it",
+    "ios": "react-native run-ios",
     "check": "pnpx @biomejs/biome check",
-    "ios": "react-native run-ios --port 8082",
+    "android": "react-native run-android",
     "lint": "pnpx @biomejs/biome lint --write",
-    "start": "react-native start --reset-cache",
     "format": "pnpx @biomejs/biome format --write",
-    "android": "react-native run-android --port 8082",
+    "start": "react-native start --reset-cache --port 8082",
     "purge": "rm -rf node_modules/ pnpm-lock.yaml ios/Podfile.lock && pnpm clean",
     "clean": "rm -rf ios/build ios/Pods android/app/build android/.cxx android/build"
   },
