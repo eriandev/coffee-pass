@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.4.2](https://github.com/eriandev/coffee-pass/compare/v0.4.1...v0.4.2) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* **android:** adapt MainActivity to RN 0.89 delegate API ([4a8c003](https://github.com/eriandev/coffee-pass/commit/4a8c0032d469119e28eedbcee78cf1e75dc6326d))
+* **android:** align Android build versions with RN 0.89 ([1bc6a9e](https://github.com/eriandev/coffee-pass/commit/1bc6a9e47686562aa268d2761a233d38eb2efedc))
+* **android:** execute React Native autolinking through cmd on Windows ([371c5bc](https://github.com/eriandev/coffee-pass/commit/371c5bce8baf1dda257846aec58069b3085635db))
+* **android:** patch `@react-native/gradle-plugin` to remove foojay resolver ([667b006](https://github.com/eriandev/coffee-pass/commit/667b006f1e1099fe565f68dc0346a7217f9e77b0))
+
+### 🚜 Code Refactoring
+
+* ignore `useReactNativePlatformComponents` rule in `use-toast` ([3c2a137](https://github.com/eriandev/coffee-pass/commit/3c2a13742f7f0ee83722458bba29e9f3df402b35))
+* ignore CHANGELOG.md file formatting or check ([bed6974](https://github.com/eriandev/coffee-pass/commit/bed6974829679c1fa21e4564ded1cc3f23e37d2c))
+
+### ⚙️ Continuous Integration
+
+* **deps:** update workflows dependencies ([f3ccceb](https://github.com/eriandev/coffee-pass/commit/f3ccceb21306823905a975491b7f65c013ff20d4))
+
+### Miscellaneous Tasks
+
+* **deps:** update dependencies ([866f67b](https://github.com/eriandev/coffee-pass/commit/866f67bf68b94bf1a3de4ef9b9d4ba1a0e07343a))
+* normalize line endings to LF across the project ([4bca0d2](https://github.com/eriandev/coffee-pass/commit/4bca0d20935462e3ec971f712cb97a06ac0aa51d))
+* **pnpm:** enforce dependency trust and security policies ([42a0b2b](https://github.com/eriandev/coffee-pass/commit/42a0b2b9fd6443c80b35aab4c17b60fc9b49cb89))
+
 ## [0.4.1](https://github.com/eriandev/coffee-pass/compare/v0.4.0...v0.4.1) (2026-10-01)
 
 ### 🐛 Bug Fixes
