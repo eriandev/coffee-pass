@@ -6,6 +6,7 @@ settings:
 
 patchedDependencies:
   '@react-native-clipboard/clipboard': 638674350ff99995772ee5601d16c52d1aed649bd52fb3eff579322e2da07a73
+  '@react-native/gradle-plugin@0.89.1': 9f51377d2616b631f7b08c87fc61dc5598e01101462212cd3304717a08f16597
   react-native-date-picker@5.0.13: cfac077e8c64e4397131deb08ee183a6479ee69956eb67f134c249db8a168bd4
 
 importers:
@@ -84,7 +85,7 @@ importers:
         version: 0.89.1(@react-native-community/cli@21.1.2(supports-color@8.1.1)(typescript@6.0.3))(@react-native/metro-config@0.89.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)
       '@react-native/gradle-plugin':
         specifier: 0.89.1
-        version: 0.89.1
+        version: 0.89.1(patch_hash=9f51377d2616b631f7b08c87fc61dc5598e01101462212cd3304717a08f16597)
       '@react-native/metro-config':
         specifier: 0.89.1
         version: 0.89.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
@@ -5025,7 +5026,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@react-native/gradle-plugin@0.89.1': {}
+  '@react-native/gradle-plugin@0.89.1(patch_hash=9f51377d2616b631f7b08c87fc61dc5598e01101462212cd3304717a08f16597)': {}
 
   '@react-native/js-polyfills@0.89.1': {}
 
@@ -6837,7 +6838,7 @@ snapshots:
       '@react-native/asset-utils': 0.89.1
       '@react-native/codegen': 0.89.1(@babel/core@7.29.21(supports-color@8.1.1))
       '@react-native/community-cli-plugin': 0.89.1(@react-native-community/cli@21.1.2(supports-color@8.1.1)(typescript@6.0.3))(@react-native/metro-config@0.89.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)
-      '@react-native/gradle-plugin': 0.89.1
+      '@react-native/gradle-plugin': 0.89.1(patch_hash=9f51377d2616b631f7b08c87fc61dc5598e01101462212cd3304717a08f16597)
       '@react-native/normalize-colors': 0.89.1
       '@react-native/virtualized-lists': 0.89.1(@types/react@19.3.4)(react-native@0.89.1(@babel/core@7.29.21(supports-color@8.1.1))(@react-native-community/cli@21.1.2(supports-color@8.1.1)(typescript@6.0.3))(@react-native/metro-config@0.89.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       anser: 1.4.10

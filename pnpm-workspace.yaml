@@ -8,4 +8,5 @@ trustPolicy: no-downgrade
 # node-options: "--permission"
 patchedDependencies:
   "@react-native-clipboard/clipboard": patches/@react-native-clipboard__clipboard.patch
+  "@react-native/gradle-plugin@0.89.1": patches/@react-native__gradle-plugin@0.89.1.patch
   react-native-date-picker@5.0.13: patches/react-native-date-picker@5.0.13.patch
